@@ -1,0 +1,13 @@
+# Python 3.11-3.13. Versions are the ones the tests pass with on 2026-12-09.
+
+huggingface_hub==2.6.0      # hf:// URLs in B3 and the upload in B2
+joblib==1.6.0               # B5/B6 scalers and the SVM
+keras==3.16.0               # B5: the .keras file is a Keras 3 format
+matplotlib==3.11.2          # B8 metrics.py graphs
+numpy==2.5.5
+pandas==3.1.2
+pytest==9.2.0
+requests==2.34.2            # B2 Open-Meteo
+scikit-learn==1.7.1         # B6 SVC + all scalers: the version the model files were saved with
+streamlit==1.68.0           # B7 dashboard, B8 live metrics (st.fragment needs >= 1.37)
+tensorflow-cpu==2.22.0      # B5 LSTM; CPU build is enough for one prediction at a time
